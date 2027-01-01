@@ -1,6 +1,6 @@
 ---
 # defaults file for kubevirt
-kubevirt_ver: v1.7.0
+kubevirt_ver: v1.10.0
 kubevirt_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -291,3 +291,135 @@ kubevirt_checksums:
     linux-arm64: sha256:509ae0036b37742186282d1c1ddf063ef57aa714c6db0c4636d105a6b3c400aa
     # https://github.com/kubevirt/kubevirt/releases/download/v1.7.0/virtctl-v1.7.0-windows-amd64.exe
     windows-amd64: sha256:6d6ccbfc61b3e634daa0c3f8777a3c5f9419a415d149b0172d1c0b8a2caf694a
+  v1.7.1:
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.1/virtctl-v1.7.1-darwin-amd64
+    darwin-amd64: sha256:289b4ded761d54c5d4a75f9dd6228c7bfb4dee9ebfa226a0ad0b4cd9ac486ca2
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.1/virtctl-v1.7.1-darwin-arm64
+    darwin-arm64: sha256:de9a84c5868e373163e565bd270d5f80b6b846c08712134e1c71a06126b9af29
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.1/virtctl-v1.7.1-linux-amd64
+    linux-amd64: sha256:e0efcfc708067fa45232f3bab9cb2de3dbcd812d4c9aab88c727025fb213079f
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.1/virtctl-v1.7.1-linux-arm64
+    linux-arm64: sha256:7737d967bc8512abedfdaa8a61a3512f93894c12162f9dde4fab73402a4f42d5
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.1/virtctl-v1.7.1-windows-amd64.exe
+    windows-amd64: sha256:e8ec58692d141decf053f78c4d3c25ed6499e61f15cff6b44fe8d754aca5ca0d
+  v1.7.2:
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.2/virtctl-v1.7.2-darwin-amd64
+    darwin-amd64: sha256:56937a12ba3dc81b13e5c898f5dbe2a30e6ae0d54abb9331f41706a2819cd43c
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.2/virtctl-v1.7.2-darwin-arm64
+    darwin-arm64: sha256:c8ab975fe48f71cd3427cc3d5497da598293e5ada7a295ddcb8b535e0f56910d
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.2/virtctl-v1.7.2-linux-amd64
+    linux-amd64: sha256:d7cc2beb9f8e7035373d8e0813fa9d529f16c7e2b203a69d80ea76095db3d747
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.2/virtctl-v1.7.2-linux-arm64
+    linux-arm64: sha256:5dd20de303d11a7d82e6c613cb6ebe6a33237c575a73d766fc6d2407aa05c7da
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.2/virtctl-v1.7.2-windows-amd64.exe
+    windows-amd64: sha256:1562dbf42d5eccff49399efb71477c80dc2b8147bba8eff2152d931ee19e47ff
+  v1.7.3:
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.3/virtctl-v1.7.3-darwin-amd64
+    darwin-amd64: sha256:66ef1d07b7296ca58f4c5f8427947102271c74a2e48001db7d454e963831a20c
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.3/virtctl-v1.7.3-darwin-arm64
+    darwin-arm64: sha256:4ddea24b1a3515b043e6db54fab332c5ab16584368196fcacd5f997aee271e97
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.3/virtctl-v1.7.3-linux-amd64
+    linux-amd64: sha256:8f7a4512339ad71f581f44d069e9f769aebbed32b1418f6e35d8079a3709d6af
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.3/virtctl-v1.7.3-linux-arm64
+    linux-arm64: sha256:185169a632877e6c01a00efc61fcdc1a16621deb5f1437df4c289acef6ef4f0c
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.3/virtctl-v1.7.3-windows-amd64.exe
+    windows-amd64: sha256:2a6d3ab097aa8971ea1e175f3cf5c3acafc0c7d29966bdf9ed8ac2c3083affbb
+  v1.7.4:
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.4/virtctl-v1.7.4-darwin-amd64
+    darwin-amd64: sha256:9519af96db198e780a47257367152c23877aef976c6b0246be31586e615faa41
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.4/virtctl-v1.7.4-darwin-arm64
+    darwin-arm64: sha256:cef7be20b621872102ebda8158133ce26733708e4a7bbcf74782d506006d8922
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.4/virtctl-v1.7.4-linux-amd64
+    linux-amd64: sha256:1fa39518f9d669814257f6e0f2d90567dd70ed1f3c9b88abaeea04014d3d4a11
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.4/virtctl-v1.7.4-linux-arm64
+    linux-arm64: sha256:804db8fcf91ea6da673db136494c562ada94c008dd63e44b340d454baaf13fa5
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.7.4/virtctl-v1.7.4-windows-amd64.exe
+    windows-amd64: sha256:fe704faff2f527a07367bedf0f766b2afba8789a561d958773c59483f497bbe6
+  v1.8.0:
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.0/virtctl-v1.8.0-darwin-amd64
+    darwin-amd64: sha256:2072dcf0a8ad5f53f99fbbc375d264a1a492bb0211470cd6209064065b65fb1e
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.0/virtctl-v1.8.0-darwin-arm64
+    darwin-arm64: sha256:9caac2fac5b3477e770fc94c471ac447fdcad7ad4ca4cd2937883cda9349a75a
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.0/virtctl-v1.8.0-linux-amd64
+    linux-amd64: sha256:9c2906b362efa1c30df2d2fd5c2fbb8ecb8c2c86007d44ef41574415d5161f1d
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.0/virtctl-v1.8.0-linux-arm64
+    linux-arm64: sha256:6ab44798fec63aea7d6aee7e5c12ee553ba57f275b034a0b7eb0c5710dc9f79e
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.0/virtctl-v1.8.0-windows-amd64.exe
+    windows-amd64: sha256:b94ca878fdb08351e750a84ad5dcb5a0a0a0207771f5ebbbc1b8b88ce97f2415
+  v1.8.1:
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.1/virtctl-v1.8.1-darwin-amd64
+    darwin-amd64: sha256:337f437dd06ce5dce87ab7fc711fd78e77d5e257c357cff6311832824d455e10
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.1/virtctl-v1.8.1-darwin-arm64
+    darwin-arm64: sha256:d0570a15d8a1ea28c1c6f94d3bdda1cd01ca7eea9e394488039a4e55037bb670
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.1/virtctl-v1.8.1-linux-amd64
+    linux-amd64: sha256:b5df019289c4bb7a409d75222b7b13c59c9d683adf0c8846c1298ae50060892e
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.1/virtctl-v1.8.1-linux-arm64
+    linux-arm64: sha256:87dec9c6c46d8c4a28bf8a1f99e32845cb0ffe320bf3dc737c7853c63bc323b2
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.1/virtctl-v1.8.1-windows-amd64.exe
+    windows-amd64: sha256:7f98cd6b46264bed2cf4a6e7290147c2f17eaca55f077caf5ce85d53266d78f6
+  v1.8.2:
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.2/virtctl-v1.8.2-darwin-amd64
+    darwin-amd64: sha256:dfff8c75e085c32e42a94586b58e4e49ba8b1eeb000de9e2185c1451c94c63a8
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.2/virtctl-v1.8.2-darwin-arm64
+    darwin-arm64: sha256:28ab862b7797524a26651559cbe12644671dde34710aff5995c0294cc2b614ff
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.2/virtctl-v1.8.2-linux-amd64
+    linux-amd64: sha256:745f3c58c6a77be65b828e67b6ad930e9039ab293ed5b2bef6d44c8681af5b75
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.2/virtctl-v1.8.2-linux-arm64
+    linux-arm64: sha256:345b29874d3c98801ad022ef3074b21e2b21a386b22a2779997ab7c74c7e6f57
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.2/virtctl-v1.8.2-windows-amd64.exe
+    windows-amd64: sha256:422d7aa6de4c3d00c02de5ace6b9e8bb946bdf092b73ec1238eb65116902c769
+  v1.8.3:
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.3/virtctl-v1.8.3-darwin-amd64
+    darwin-amd64: sha256:a2847486b52ccef3899f290c88922c835bf4fd484f848063ed27106b4800add7
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.3/virtctl-v1.8.3-darwin-arm64
+    darwin-arm64: sha256:3de2e690d90fe77de1b90007ee7fffba73c5f16016f86dfe1968f469d53a288d
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.3/virtctl-v1.8.3-linux-amd64
+    linux-amd64: sha256:91855c13ffcc279f13ab47772fd23074855914c7b6f88af306c87a7089bc6536
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.3/virtctl-v1.8.3-linux-arm64
+    linux-arm64: sha256:5cab0598c56afdfea6051c980f26d3859b1b33dc036d3df81d814d67efb00ef9
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.3/virtctl-v1.8.3-windows-amd64.exe
+    windows-amd64: sha256:fd76bbfee825f49d269950bef4c2ea5e64a631137a0ff8476cef5a9624cb3159
+  v1.8.4:
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.4/virtctl-v1.8.4-darwin-amd64
+    darwin-amd64: sha256:95d8ae99d01dbf45d64ce0d94322ff3037e0dcc349215f08d93f69bbb63b93b0
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.4/virtctl-v1.8.4-darwin-arm64
+    darwin-arm64: sha256:3289878f7e6cb04f1192331b157d721d339bbe54f4ffb7550a1c4c5c1ab1793b
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.4/virtctl-v1.8.4-linux-amd64
+    linux-amd64: sha256:7125d69c3b3e9c8185c106d9cdf77a817491e4657ac47f4509fb40d7aea59cca
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.4/virtctl-v1.8.4-linux-arm64
+    linux-arm64: sha256:60337a00189d152b75cc23fbe3c40cd32eed06285eda578ffb07d08439800097
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.8.4/virtctl-v1.8.4-windows-amd64.exe
+    windows-amd64: sha256:3410f57e546eb2913c038a55b764953b35e1ef0754abc3e5b32277ba87fe7943
+  v1.9.0:
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.9.0/virtctl-v1.9.0-darwin-amd64
+    darwin-amd64: sha256:8777a451a7e0e7f7692fe4ad30d5acf4464c439f8fb44eb0069d081eba60c1d7
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.9.0/virtctl-v1.9.0-darwin-arm64
+    darwin-arm64: sha256:8527cf7601a6d1a2fa3e8014bacacc9e7dd1a338bc572c74d3734360a344d116
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.9.0/virtctl-v1.9.0-linux-amd64
+    linux-amd64: sha256:40ede2ee37c98a1aeed71c9c219616a05247ce2be109e1edddf0477572e8b978
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.9.0/virtctl-v1.9.0-linux-arm64
+    linux-arm64: sha256:9d9b45d0f09ba2316d255bc629154f293210f803d51ace7995c9f2260999e78e
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.9.0/virtctl-v1.9.0-windows-amd64.exe
+    windows-amd64: sha256:8de9e4d23d5ef9a96534c3aa2e74ce4f47fe6a3193f1b7b14e546fb0d1ed445d
+  v1.9.1:
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.9.1/virtctl-v1.9.1-darwin-amd64
+    darwin-amd64: sha256:dd414cea44975f573f3e635937df766942423ec79b64e29cb91826fcc63b8056
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.9.1/virtctl-v1.9.1-darwin-arm64
+    darwin-arm64: sha256:91a331acb7e07eeeefdd2378910c500d60269b12f183fba17eac12109f4b8717
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.9.1/virtctl-v1.9.1-linux-amd64
+    linux-amd64: sha256:c289393c8186a258653594605f5199b4c171a3131e6e409ed204a96b491b782a
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.9.1/virtctl-v1.9.1-linux-arm64
+    linux-arm64: sha256:12a26aa4f1088594eeafb76b209e1c9752fa6a10d968b6c98364f96f6c1ecbc5
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.9.1/virtctl-v1.9.1-windows-amd64.exe
+    windows-amd64: sha256:61b4973367501bb92f9832385bdb725bc603e58630772c4eba3a5fa92a31f4c8
+  v1.10.0:
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.10.0/virtctl-v1.10.0-darwin-amd64
+    darwin-amd64: sha256:d3922c0cee0e00a1c72321671316978feafa7db705fa808a6d555664fd0f0715
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.10.0/virtctl-v1.10.0-darwin-arm64
+    darwin-arm64: sha256:1b740833a3c688843e21cd6edf29c7a31bb67b15848bc55b35e3d70fbb12a2f7
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.10.0/virtctl-v1.10.0-linux-amd64
+    linux-amd64: sha256:a46a344917e7131c5bdebcc186804b16127b9b6606525e39beacfbb9e326e737
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.10.0/virtctl-v1.10.0-linux-arm64
+    linux-arm64: sha256:4295a93ec83fef3a236fdc2e2aa2bd45eebafc43070411f370678a21399984a5
+    # https://github.com/kubevirt/kubevirt/releases/download/v1.10.0/virtctl-v1.10.0-windows-amd64.exe
+    windows-amd64: sha256:6ca7456237aebb5f76ebab1e310f19064b0acafb1c6afde80f68463e8f0b9822
